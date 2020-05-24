@@ -1,1 +1,1 @@
-Se van usar Datos de una API Fake en la cual agregaremos los modelos de esos datos.
+Se van usar Datos de una API Fake en la cual crearemos los modelos de esos datos.
